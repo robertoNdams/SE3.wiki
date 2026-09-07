@@ -1,4 +1,4 @@
-Welcome # SE3 — Self-Evolving Execution Engine
+Welcome #SE3 — Self-Evolving Execution Engine
 
 **SE3 (Self-Evolving Execution Engine)** is a research-oriented autonomous data execution system designed to continuously discover, evaluate, and improve execution strategies for analytical workloads.
 
